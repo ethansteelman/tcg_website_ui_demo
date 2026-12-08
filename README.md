@@ -41,6 +41,26 @@ Built by myself with AI-assisted development, 2026.
 
 ## Code Highlights
 
+### Calendar View Algorithm
+
+```tsx
+// Build a month grid: leading blanks, then days 1..N.
+// A 7-column CSS grid wraps the flat array into weeks automatically.
+const firstWeekday = new Date(year, month, 1).getDay();
+const daysInMonth = new Date(year, month + 1, 0).getDate();
+
+const cells: (number | null)[] = [
+  ...Array(firstWeekday).fill(null),
+  ...Array.from({ length: daysInMonth }, (_, i) => i + 1),
+];
+
+// Group events by date in a single pass.
+const byDate: Record<string, ShopEvent[]> = {};
+for (const event of events) {
+  (byDate[event.date] ??= []).push(event);
+}
+```
+
 ### Variant-driven `Button` component
 
 ```tsx
