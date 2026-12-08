@@ -8,26 +8,36 @@ Built by myself with AI-assisted development, 2026.
 
 - **Next.js** (App Router) with **React** and **TypeScript**
 - **Tailwind CSS** (v4) with a centralized theme
-- Deployed on a managed hosting platform
+- Designed for deployment on a managed hosting platform
 
 ## Screenshots
 
-| Home (desktop) | Home (mobile) |
-| --- | --- |
-| ![Home desktop](screenshots/home-desktop.png) | ![Home mobile](screenshots/home-mobile.png) |
+### Home Page (Desktop)
+![Home Page (Desktop)](screenshots/home_page_desktop.png)
 
-| Events list | Events calendar |
-| --- | --- |
-| ![Events list](screenshots/events-list.png) | ![Events calendar](screenshots/events-calendar.png) |
+### Home Page (Mobile)
+![Home Page (Mobile)](screenshots/home_page_mobile.png)
+
+### Mobile Hamburger Menu
+![Mobile Hamburger Menu](screenshots/mobile_hamburger_menu.png)
+
+### Inventory and Events Preview
+![Inventory and Events Preview](screenshots/inventory_events_home_previews.png)
+
+### Events Page (Calendar View)
+![Events Page (Calendar View)](screenshots/calendar_view_events.png)
+
+### Events Page (List View)
+![Events Page (List View)](screenshots/events_page_list_view.png)
 
 ## Features
 
-- Responsive layout with a mobile hamburger menu (keyboard and screen reader accessible)
+- Responsive layout with a mobile hamburger menu, built with keyboard navigation and ARIA labeling
 - Events page with type filters and a month calendar view
 - Shared layout, header, and footer; reusable `Button`, `Container`, and card components
 - Site content and navigation driven from a single config file, so pages are easy to add or remove
 - Design tokens (colors, fonts) defined in one place for easy rebranding
-- Placeholder inventory UI built against a typed data model, designed so a commerce platform can be connected later
+- Placeholder inventory UI, structured so a commerce platform can be connected later
 
 ## Code Highlights
 
